@@ -142,17 +142,17 @@ The story is still being written, one day at a time, in [`daily/`](daily/).
 ## 📰 Latest updates
 
 <!-- LATEST:START -->
-_Last updated 2026-11-30 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
+_Last updated 2026-12-01 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
 
 | Date | Highlights |
 |---|---|
+| [2026-12-01](daily/2026/12/2026-12-01.md) | 🆕 New on the GitHub Changelog (7): Upcoming GitHub platform limits protect the customer experience; The GitHub command palette, rebuilt |
 | [2026-11-30](daily/2026/11/2026-11-30.md) | 🔎 Milestone deep-dive |
 | [2026-11-29](daily/2026/11/2026-11-29.md) | 🔎 Milestone deep-dive |
 | [2026-11-28](daily/2026/11/2026-11-28.md) | 🔎 Milestone deep-dive |
 | [2026-11-27](daily/2026/11/2026-11-27.md) | 🔎 Milestone deep-dive |
 | [2026-11-26](daily/2026/11/2026-11-26.md) | 🆕 New on the GitHub Changelog (1): Copilot code review billing will default to the organization |
 | [2026-11-25](daily/2026/11/2026-11-25.md) | 🆕 New on the GitHub Changelog (1): More predictable notifications on GitHub.com |
-| [2026-11-24](daily/2026/11/2026-11-24.md) | 🆕 New on the GitHub Changelog (4): Issue statuses and repository boards are in public preview; Secret scanning reduces false positives for Slack |
 <!-- LATEST:END -->
 
 ## 🗂️ Explore by era
