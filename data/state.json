@@ -62,7 +62,13 @@
     "https://github.blog/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
     "https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
     "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-    "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview"
+    "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+    "https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+    "https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+    "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
+    "https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
+    "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+    "https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview"
   ],
-  "last_run": "2026-12-03"
+  "last_run": "2026-12-04"
 }
