@@ -142,17 +142,17 @@ The story is still being written, one day at a time, in [`daily/`](daily/).
 ## 📰 Latest updates
 
 <!-- LATEST:START -->
-_Last updated 2026-12-06 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
+_Last updated 2026-12-07 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
 
 | Date | Highlights |
 |---|---|
+| [2026-12-07](daily/2026/12/2026-12-07.md) | 🔎 Milestone deep-dive |
 | [2026-12-06](daily/2026/12/2026-12-06.md) | 🔎 Milestone deep-dive |
 | [2026-12-05](daily/2026/12/2026-12-05.md) | 🆕 New on the GitHub Changelog (6): Billing contact email verification is now available; New GitHub Apps and OAuth apps require expiring user tokens |
 | [2026-12-04](daily/2026/12/2026-12-04.md) | 🆕 New on the GitHub Changelog (6): GitHub Copilot server-to-server authentication is now generally available; Pull request Overview updates for comments and reviews |
 | [2026-12-03](daily/2026/12/2026-12-03.md) | 🆕 New on the GitHub Changelog (5): Per-model token breakdown in the AI usage REST API; Billing usage report API limited to the past 24 months |
 | [2026-12-01](daily/2026/12/2026-12-01.md) | 🆕 New on the GitHub Changelog (7): Upcoming GitHub platform limits protect the customer experience; The GitHub command palette, rebuilt |
 | [2026-11-30](daily/2026/11/2026-11-30.md) | 🔎 Milestone deep-dive |
-| [2026-11-29](daily/2026/11/2026-11-29.md) | 🔎 Milestone deep-dive |
 <!-- LATEST:END -->
 
 ## 🗂️ Explore by era
