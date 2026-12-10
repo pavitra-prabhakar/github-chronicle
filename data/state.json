@@ -79,7 +79,12 @@
     "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
     "https://github.blog/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
     "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-    "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga"
+    "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+    "https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
+    "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+    "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
+    "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+    "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga"
   ],
-  "last_run": "2026-12-09"
+  "last_run": "2026-12-10"
 }
