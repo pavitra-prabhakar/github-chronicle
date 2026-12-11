@@ -84,7 +84,10 @@
     "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
     "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
     "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-    "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga"
+    "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+    "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
+    "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+    "https://github.blog/changelog/2026-12-10-issue-artifacts-ga"
   ],
-  "last_run": "2026-12-10"
+  "last_run": "2026-12-11"
 }
