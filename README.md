@@ -142,17 +142,17 @@ The story is still being written, one day at a time, in [`daily/`](daily/).
 ## 📰 Latest updates
 
 <!-- LATEST:START -->
-_Last updated 2026-12-12 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
+_Last updated 2026-12-13 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
 
 | Date | Highlights |
 |---|---|
+| [2026-12-13](daily/2026/12/2026-12-13.md) | 🆕 New on the GitHub Changelog (1): Decision models in GitHub Copilot |
 | [2026-12-12](daily/2026/12/2026-12-12.md) | 🆕 New on the GitHub Changelog (2): GPT-6.3 Astra in GitHub Copilot; Improvements to GitHub Copilot usage reporting |
 | [2026-12-11](daily/2026/12/2026-12-11.md) | 🆕 New on the GitHub Changelog (3): Issue statuses and repository boards preview improvements; Programmatic tool calling in GitHub Copilot |
 | [2026-12-10](daily/2026/12/2026-12-10.md) | 🆕 New on the GitHub Changelog (5): View and remove organization access to your npm packages; GitHub Desktop 4.0: Copilot-assisted and per-account commits |
 | [2026-12-09](daily/2026/12/2026-12-09.md) | 🆕 New on the GitHub Changelog (5): Dependabot self-hosted runners will require Docker 23+; Dependabot alerts now pause on inactive repositories |
 | [2026-12-08](daily/2026/12/2026-12-08.md) | 🔎 Milestone deep-dive |
 | [2026-12-07](daily/2026/12/2026-12-07.md) | 🔎 Milestone deep-dive |
-| [2026-12-06](daily/2026/12/2026-12-06.md) | 🔎 Milestone deep-dive |
 <!-- LATEST:END -->
 
 ## 🗂️ Explore by era
