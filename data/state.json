@@ -90,7 +90,9 @@
     "https://github.blog/changelog/2026-12-10-issue-artifacts-ga",
     "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
     "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-    "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk"
+    "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+    "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+    "https://github.blog/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion"
   ],
-  "last_run": "2026-12-13"
+  "last_run": "2026-12-14"
 }
