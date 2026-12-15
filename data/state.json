@@ -92,7 +92,17 @@
     "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
     "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
     "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
-    "https://github.blog/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion"
+    "https://github.blog/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion",
+    "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+    "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+    "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+    "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+    "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+    "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+    "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+    "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+    "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+    "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview"
   ],
-  "last_run": "2026-12-14"
+  "last_run": "2026-12-15"
 }
