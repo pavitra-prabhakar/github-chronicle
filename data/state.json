@@ -102,7 +102,10 @@
     "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
     "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
     "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-    "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview"
+    "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
+    "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+    "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+    "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat"
   ],
-  "last_run": "2026-12-15"
+  "last_run": "2026-12-16"
 }
