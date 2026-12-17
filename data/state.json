@@ -105,7 +105,14 @@
     "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
     "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
     "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
-    "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat"
+    "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+    "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+    "https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+    "https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+    "https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+    "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+    "https://github.blog/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+    "https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga"
   ],
-  "last_run": "2026-12-16"
+  "last_run": "2026-12-17"
 }
