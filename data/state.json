@@ -112,7 +112,14 @@
     "https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
     "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
     "https://github.blog/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
-    "https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga"
+    "https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga",
+    "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+    "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+    "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+    "https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+    "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+    "https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+    "https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga"
   ],
-  "last_run": "2026-12-17"
+  "last_run": "2026-12-18"
 }
