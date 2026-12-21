@@ -124,7 +124,8 @@
     "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
     "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
     "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-    "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga"
+    "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+    "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion"
   ],
-  "last_run": "2026-12-20"
+  "last_run": "2026-12-21"
 }
