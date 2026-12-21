@@ -142,17 +142,17 @@ The story is still being written, one day at a time, in [`daily/`](daily/).
 ## 📰 Latest updates
 
 <!-- LATEST:START -->
-_Last updated 2026-12-20 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
+_Last updated 2026-12-21 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
 
 | Date | Highlights |
 |---|---|
+| [2026-12-21](daily/2026/12/2026-12-21.md) | 🆕 New on the GitHub Changelog (1): Code scanning webhook for completed SARIF uploads |
 | [2026-12-20](daily/2026/12/2026-12-20.md) | 🔎 Milestone deep-dive |
 | [2026-12-19](daily/2026/12/2026-12-19.md) | 🆕 New on the GitHub Changelog (5): GitHub Copilot models deprecated on December 18, 2026; GitHub Apps now trust Actions workflows as credentials |
 | [2026-12-18](daily/2026/12/2026-12-18.md) | 🗓️ On this day in GitHub history, 🆕 New on the GitHub Changelog (7): Corrected VS Code agent counts in Copilot usage metrics; GitHub Copilot app versions now available in the usage metrics API |
 | [2026-12-17](daily/2026/12/2026-12-17.md) | 🆕 New on the GitHub Changelog (7): GitHub Copilot is now generally available in Xcode; GitHub CLI: Expiring tokens by default for new sign-ins |
 | [2026-12-16](daily/2026/12/2026-12-16.md) | 🆕 New on the GitHub Changelog (3): Weekly scheduled AI scans for repositories; Secret scanning adds detectors for Datadog and Siemens |
 | [2026-12-15](daily/2026/12/2026-12-15.md) | 🗓️ On this day in GitHub history, 🆕 New on the GitHub Changelog (10): GitHub Copilot models deprecated on December 14, 2026; Kimi K3.1 Pro is now available in GitHub Copilot |
-| [2026-12-14](daily/2026/12/2026-12-14.md) | 🆕 New on the GitHub Changelog (2): Package firewall now supports Python packages; Code scanning webhook for completed SARIF uploads |
 <!-- LATEST:END -->
 
 ## 🗂️ Explore by era
