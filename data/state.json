@@ -125,7 +125,11 @@
     "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
     "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
     "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-    "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion"
+    "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+    "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
+    "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+    "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+    "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot"
   ],
-  "last_run": "2026-12-21"
+  "last_run": "2026-12-22"
 }
