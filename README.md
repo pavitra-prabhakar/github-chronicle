@@ -142,17 +142,17 @@ The story is still being written, one day at a time, in [`daily/`](daily/).
 ## 📰 Latest updates
 
 <!-- LATEST:START -->
-_Last updated 2026-12-23 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
+_Last updated 2026-12-24 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
 
 | Date | Highlights |
 |---|---|
+| [2026-12-24](daily/2026/12/2026-12-24.md) | 🆕 New on the GitHub Changelog (1): Secret scanning adds CrowdStrike and GoDaddy detectors |
 | [2026-12-23](daily/2026/12/2026-12-23.md) | 🆕 New on the GitHub Changelog (2): Secret scanning adds a detector for Confluent; Public monitoring adds alerts for generic patterns |
 | [2026-12-22](daily/2026/12/2026-12-22.md) | 🆕 New on the GitHub Changelog (4): Email notification fixes on github.com; Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot |
 | [2026-12-21](daily/2026/12/2026-12-21.md) | 🆕 New on the GitHub Changelog (1): Code scanning webhook for completed SARIF uploads |
 | [2026-12-20](daily/2026/12/2026-12-20.md) | 🔎 Milestone deep-dive |
 | [2026-12-19](daily/2026/12/2026-12-19.md) | 🆕 New on the GitHub Changelog (5): GitHub Copilot models deprecated on December 18, 2026; GitHub Apps now trust Actions workflows as credentials |
 | [2026-12-18](daily/2026/12/2026-12-18.md) | 🗓️ On this day in GitHub history, 🆕 New on the GitHub Changelog (7): Corrected VS Code agent counts in Copilot usage metrics; GitHub Copilot app versions now available in the usage metrics API |
-| [2026-12-17](daily/2026/12/2026-12-17.md) | 🆕 New on the GitHub Changelog (7): GitHub Copilot is now generally available in Xcode; GitHub CLI: Expiring tokens by default for new sign-ins |
 <!-- LATEST:END -->
 
 ## 🗂️ Explore by era
