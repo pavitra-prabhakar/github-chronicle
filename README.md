@@ -142,17 +142,17 @@ The story is still being written, one day at a time, in [`daily/`](daily/).
 ## 📰 Latest updates
 
 <!-- LATEST:START -->
-_Last updated 2026-12-25 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
+_Last updated 2026-12-26 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
 
 | Date | Highlights |
 |---|---|
+| [2026-12-26](daily/2026/12/2026-12-26.md) | 🔎 Milestone deep-dive |
 | [2026-12-25](daily/2026/12/2026-12-25.md) | 🆕 New on the GitHub Changelog (1): Automations cron trigger and more in Copilot for JetBrains |
 | [2026-12-24](daily/2026/12/2026-12-24.md) | 🆕 New on the GitHub Changelog (1): Secret scanning adds CrowdStrike and GoDaddy detectors |
 | [2026-12-23](daily/2026/12/2026-12-23.md) | 🆕 New on the GitHub Changelog (2): Secret scanning adds a detector for Confluent; Public monitoring adds alerts for generic patterns |
 | [2026-12-22](daily/2026/12/2026-12-22.md) | 🆕 New on the GitHub Changelog (4): Email notification fixes on github.com; Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot |
 | [2026-12-21](daily/2026/12/2026-12-21.md) | 🆕 New on the GitHub Changelog (1): Code scanning webhook for completed SARIF uploads |
 | [2026-12-20](daily/2026/12/2026-12-20.md) | 🔎 Milestone deep-dive |
-| [2026-12-19](daily/2026/12/2026-12-19.md) | 🆕 New on the GitHub Changelog (5): GitHub Copilot models deprecated on December 18, 2026; GitHub Apps now trust Actions workflows as credentials |
 <!-- LATEST:END -->
 
 ## 🗂️ Explore by era
