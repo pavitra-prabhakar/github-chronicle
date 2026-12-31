@@ -142,17 +142,17 @@ The story is still being written, one day at a time, in [`daily/`](daily/).
 ## 📰 Latest updates
 
 <!-- LATEST:START -->
-_Last updated 2026-12-30 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
+_Last updated 2026-12-31 by the Daily Chronicle workflow. Full log in [`daily/`](daily/)._
 
 | Date | Highlights |
 |---|---|
+| [2026-12-31](daily/2026/12/2026-12-31.md) | 🔎 Milestone deep-dive |
 | [2026-12-30](daily/2026/12/2026-12-30.md) | 🔎 Milestone deep-dive |
 | [2026-12-29](daily/2026/12/2026-12-29.md) | 🗓️ On this day in GitHub history, 🔎 Milestone deep-dive |
 | [2026-12-28](daily/2026/12/2026-12-28.md) | 🔎 Milestone deep-dive |
 | [2026-12-27](daily/2026/12/2026-12-27.md) | 🆕 New on the GitHub Changelog (1): Secret scanning adds Anthropic and Baseten detectors |
 | [2026-12-26](daily/2026/12/2026-12-26.md) | 🔎 Milestone deep-dive |
 | [2026-12-25](daily/2026/12/2026-12-25.md) | 🆕 New on the GitHub Changelog (1): Automations cron trigger and more in Copilot for JetBrains |
-| [2026-12-24](daily/2026/12/2026-12-24.md) | 🆕 New on the GitHub Changelog (1): Secret scanning adds CrowdStrike and GoDaddy detectors |
 <!-- LATEST:END -->
 
 ## 🗂️ Explore by era
